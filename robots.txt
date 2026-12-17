@@ -1,0 +1,5 @@
+# Everyone, including AI assistants' crawlers, may read this site.
+User-agent: *
+Allow: /
+
+Sitemap: https://bigmountainoutpost.com/sitemap.xml
